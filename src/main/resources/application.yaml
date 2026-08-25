@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: product-grpc-service
+
+grpc:
+  server:
+    port: 50053
